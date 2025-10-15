@@ -1,0 +1,1 @@
+# Automat_cu_stari_finite
