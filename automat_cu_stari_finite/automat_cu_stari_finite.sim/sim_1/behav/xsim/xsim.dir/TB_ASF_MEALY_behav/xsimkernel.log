@@ -1,0 +1,4 @@
+Running: xsim.dir/TB_ASF_MEALY_behav/xsimk.exe -simmode gui -wdb TB_ASF_MEALY_behav.wdb -simrunnum 0 -socket 50560
+Design successfully loaded
+Design Loading Memory Usage: 7168 KB (Peak: 7168 KB)
+Design Loading CPU Usage: 15 ms

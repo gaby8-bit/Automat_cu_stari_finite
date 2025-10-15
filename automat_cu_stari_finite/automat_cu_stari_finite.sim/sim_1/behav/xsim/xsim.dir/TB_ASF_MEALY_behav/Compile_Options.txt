@@ -1,0 +1,1 @@
+-wto "d6907d36287c4a9c8cf0e6a300149aaa" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "TB_ASF_MEALY_behav" "xil_defaultlib.TB_ASF_MEALY" -log "elaborate.log" 
